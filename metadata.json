@@ -1,0 +1,6 @@
+{
+  "name": "Campus Dine",
+  "description": "University Cafeteria Account Management System with JWT auth and role-based access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

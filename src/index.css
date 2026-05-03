@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #10b981; /* emerald-500 */
+  --color-primary-hover: #059669; /* emerald-600 */
+  --color-secondary: #0284c7; /* sky-600 */
+  --color-secondary-container: #f0f9ff; /* sky-50 */
+  
+  --spacing-sidebar-width: 256px; /* w-64 */
+  --spacing-container-max: 1100px;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --shadow-card: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-modal: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+body {
+  background-color: #f8fafc; /* slate-50 */
+  color: #0f172a; /* slate-900 */
+}
+
+.geometric-card {
+  @apply bg-white border border-slate-200 rounded-2xl shadow-card;
+}
+
+.geometric-button-primary {
+  @apply bg-primary text-white rounded-full px-5 py-2 text-sm font-semibold flex items-center gap-2 hover:bg-primary-hover shadow-md shadow-emerald-100 transition-all active:scale-95;
+}
+
+.geometric-input {
+  @apply bg-slate-100 border-none rounded-full py-2 px-4 text-sm focus:ring-2 focus:ring-secondary transition-all outline-none;
+}
+
+.auth-background {
+  background: radial-gradient(circle at top left, rgba(16, 185, 129, 0.03) 0%, transparent 40%),
+              radial-gradient(circle at bottom right, rgba(2, 132, 199, 0.03) 0%, transparent 40%),
+              #f8fafc;
+}
